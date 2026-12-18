@@ -1,7 +1,7 @@
 [app]
-title = Kasir Terminal
-package.name = kasirterminal
-package.domain = org.kampus
+title = Kasir Terminal Aulia
+package.name = kasirterminalaulia
+package.domain = org.kasiraulia
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
